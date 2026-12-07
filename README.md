@@ -1,6 +1,6 @@
 # Alquerque de 12 - Python
 
-This is a project with a partial implementation of the medieval boardgame "Alquerque de 12", focused on modeling the board, movemet rulesand game state transitions.
+This is a project with a partial implementation of the medieval boardgame "Alquerque de 12", focused on modeling the board, movement rules and game state transitions.
 
 ## Motivation
 
